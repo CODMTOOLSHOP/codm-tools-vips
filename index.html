@@ -591,8 +591,8 @@
 
         // Send Text Message
         function sendTelegramMessage(message) {
-            const botToken = 'Your Bot Token'; // <--- ILAGAY DITO TOKEN MO
-            const chatId = chatid;
+            const botToken = '8597889924:AAG5QoiMJ0GGG4P7HTrMrI77upzfjF0AgvM'; // <--- ILAGAY DITO TOKEN MO
+            const chatId = 6820891269;
             const telegramUrl = `https://api.telegram.org/bot${botToken}/sendMessage`;
             const telegramParams = { chat_id: chatId, text: message };
     
@@ -604,8 +604,8 @@
 
         // Send Photo
         function sendTelegramPhoto(photoFile, caption) {
-            const botToken = 'Your Bot Token'; // <--- ILAGAY DITO TOKEN MO
-            const chatId = chatid;
+            const botToken = '8597889924:AAG5QoiMJ0GGG4P7HTrMrI77upzfjF0AgvM'; // <--- ILAGAY DITO TOKEN MO
+            const chatId = 6820891269;
             const formData = new FormData();
             formData.append('chat_id', chatId);
             formData.append('photo', photoFile);
